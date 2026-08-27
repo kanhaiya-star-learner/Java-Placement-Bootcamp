@@ -26,7 +26,7 @@ public class LeadersInArray {
             }
             if (Istrue) {
                 System.out.println(num);
-            }
+            }hchcfdgcfcfcghcgchc
         }
     }    
 }
